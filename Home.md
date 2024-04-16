@@ -23,5 +23,9 @@ Welcome to Beatstreet, a free website where you can listen to your favorite musi
 # Getting Started
 You can access the music app her by clicking the link: [Beatstreet](https://beatstreet.netlify.app/)
 # Screenshots
-#Home Page
-![home](public/images/DesktopHomepageSS.png)
+## Home Page
+![DesktopHomepageSS](https://github.com/oiuyhtrfesa/oiuyhtrfesa-oiuyhtrfesa-FullStackInternship_music_app/assets/109503372/887d2e41-9f94-4aae-b544-3e9c70784857)
+## Search Result
+![DesktopSearchresult](https://github.com/oiuyhtrfesa/oiuyhtrfesa-oiuyhtrfesa-FullStackInternship_music_app/assets/109503372/23a20f66-9c45-4e92-bae1-c13d9c1666b6)
+## Playlist
+![DesktopPlaylist](https://github.com/oiuyhtrfesa/oiuyhtrfesa-oiuyhtrfesa-FullStackInternship_music_app/assets/109503372/0f11e723-234d-4104-bc57-de06c18ca6bb)
